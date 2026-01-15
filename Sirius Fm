@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://gist.githubusercontent.com/kailon12345/0c9c9a15d6eb556c0a09241d33f4750d/raw/6ceea0ce626131c76597ec026bc29d8f49827034/gistfile1.txt"))()
